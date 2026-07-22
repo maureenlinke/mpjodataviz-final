@@ -4,8 +4,22 @@ title: "mpjodataviz-final"
 
 This is a Quarto website. but it can be so much more
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.\
+\
+Headline
 
-```{r}
-1 + 1
-```
+Intro graph
+
+TK
+
+TK
+
+TK
+
+Add another paragraph
+
+Story kicker
+
+ll
+
+Making a change and adding a sentence

@@ -2,7 +2,7 @@
 title: "mpjodataviz-final"
 ---
 
-This is a Quarto website.
+This is a Quarto website. but it can be so much more
 
 To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
 
